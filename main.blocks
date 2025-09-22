@@ -1,0 +1,25 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="Q0DRxl4~d|9}+7ws0mg9">traffic light</variable><variable id="0RfG_l3y/mTOk9@0h`j/">turn</variable></variables><block type="pxt-on-start" id="jxQ[nl`Mow-[uxo!m_X)" x="0" y="0"><statement name="HANDLER"><block type="set_traffic_light_led" id="+|+#:[+2);A#YQS/MAt,"><field name="ledColour">Kitronik_STOPbit.LightColours.Red</field><field name="illumination">Kitronik_STOPbit.DisplayLights.On</field><next><block type="set_traffic_light_state" id="qewJQKbGsZM[a%v/yg`_"><field name="lightState">Kitronik_STOPbit.LightStates.Stop</field><next><block type="device_show_leds" id="D*m[:f%f(9SeN6{$^].["><field name="LEDS">`
+        # . . . # 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        # . . . #
+        `</field></block></next></block></next></block></statement></block><block type="device_button_event" id="F11LEGW*CnS2/v7ZTs[z" x="873" y="38"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="set_traffic_light_led" id="uIR5lo,St6awVFhkzK|K"><field name="ledColour">Kitronik_STOPbit.LightColours.Red</field><field name="illumination">Kitronik_STOPbit.DisplayLights.Off</field><next><block type="set_traffic_light_led" id="i.}R*NXZ!po[UD3e,}D5"><field name="ledColour">Kitronik_STOPbit.LightColours.Green</field><field name="illumination">Kitronik_STOPbit.DisplayLights.On</field><next><block type="device_show_leds" id="=:JN~mSIH7fe0%{^W%d7"><field name="LEDS">`
+        . . # . . 
+        . # . . . 
+        # # # # # 
+        . # . . . 
+        . . # . .
+        `</field><next><block type="device_pause" id="-UYa$!+u.8{Atz[=o1FE"><value name="pause"><shadow type="timePicker" id="}J=s[@U|-KbP:tD4C%.~"><field name="ms">5000</field></shadow></value><next><block type="set_traffic_light_led" id="ZL^wYnR57GSUDGTd]NL*"><field name="ledColour">Kitronik_STOPbit.LightColours.Green</field><field name="illumination">Kitronik_STOPbit.DisplayLights.Off</field><next><block type="set_traffic_light_led" id="P*U/@FVY_p@_SJ4kJ8+d"><field name="ledColour">Kitronik_STOPbit.LightColours.Yellow</field><field name="illumination">Kitronik_STOPbit.DisplayLights.On</field><next><block type="device_show_leds" id="hn,(ZK?2beW8Q:MD6@hN"><field name="LEDS">`
+        . . # . . 
+        . . # . . 
+        . . # . . 
+        . . # . . 
+        . . # . .
+        `</field><next><block type="device_pause" id="xzTbV_)JqdsWX0XPtapb"><value name="pause"><shadow type="timePicker" id="D1_=OB))13PiNGS%yobh"><field name="ms">2000</field></shadow></value><next><block type="device_show_leds" id="C^H=aD7}WhPT6=@/,_!{"><field name="LEDS">`
+        # . . . # 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        # . . . #
+        `</field><next><block type="set_traffic_light_led" id="W4;G~H.)s=^/oivK1%vq"><field name="ledColour">Kitronik_STOPbit.LightColours.Yellow</field><field name="illumination">Kitronik_STOPbit.DisplayLights.Off</field><next><block type="set_traffic_light_led" id="{EO-lm?gKuv[lDlKWklG"><field name="ledColour">Kitronik_STOPbit.LightColours.Red</field><field name="illumination">Kitronik_STOPbit.DisplayLights.On</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
